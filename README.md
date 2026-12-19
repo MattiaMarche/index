@@ -164,7 +164,7 @@ Built with Expo, also showing a complex UI where the user can both record and wa
 
 **Current status**
 - In production since 2020
-- Used by ~150 professionals, including italian universities
+- Used by ~150 professionals, including Italian universities
 - Connected to a secure back-end with JWT auth and encrypted data
 
 **Created at**
@@ -501,10 +501,10 @@ It also introduces a new way to handle settings, faster than the WordPress defau
 </div>
 
 Plugin built for specific situations where:
-- A high number of request are made on posts or custom types
+- A high number of requests are made on posts or custom types
 - Requests need to filter or manipulate data using custom fields
 - Import and export needs to be simple and maintainable
-- Introducing plugins like `ACF` decrease performances since every filtered request takes too much to join tables and perform checks or updates on custom fields
+- Introducing plugins like `ACF` decreases performance since every filtered request takes too much to join tables and perform checks or updates on custom fields
 - Data should be visible and filtered by front-end users, in highly customizable tables with a tailor made UI
 
 In this case it's the perfect plugin, since:
