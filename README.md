@@ -1,4 +1,4 @@
-# Private Projects
+# Projects
 
 This repository lists some of the private or internal projects I've worked on over the years.
 
@@ -17,8 +17,9 @@ Spoiler: created in less than 15 minutes with **KLIK**!
 - Author: Mattia Marchesini
 - Email: [info@mattiamarchesini.com](mailto:info@mattiamarchesini.com)
 - Website (Personal): [https://mattiamarchesini.com](https://mattiamarchesini.com)
-- Website (SEO): [https://marches.dev](https://marches.dev)
+- Services: [https://marches.dev](https://marches.dev)
 - Linkedin: [Mattia Marchesini](https://www.linkedin.com/in/mattia-marchesini-030044b1/)
+- Web Portfolio (DEMO for KLIK): [https://marchesini-portfolio.vercel.app/portfolio](https://marchesini-portfolio.vercel.app/portfolio)
 
 ## Table of Contents
 
@@ -33,7 +34,7 @@ Spoiler: created in less than 15 minutes with **KLIK**!
   - [Medical Front-end](#medical-front-end)
 - [Angular](#angular)
   - [Boat Management (Angular 2)](#boat-management-angular-2)
-  - [Coltivation App (Ionic 4)](#coltivation-app-ionic-4)
+  - [Cultivation App (Ionic 4)](#coltivation-app-ionic-4)
 - [Industry and Automations](#industry-and-automations)
   - [XPM Framework](#xpm-framework)
   - [Theme](#theme)
@@ -76,8 +77,8 @@ developer and logged.
 
 **Current status**
 - Private, in active development
-- Built on the experience of the modules below, created between 2025-04 and 2025-09
-- Validated on 50+ experimental projects and 10+ real-world projects, with a total of 800k+ lines of code generated
+- Built on the experience of the modules below, created between 2022-04 (first KLIK prototype) and 2025-09
+- Validated on 50+ experimental projects and 10+ real-world projects
 - Fully functional in real-world e2e environments (local + remote)
 - Improving accuracy and generated code quality (measured on prototypes and real-world projects)
 - Rebranding (2026/2027) and preparing for public release
@@ -221,7 +222,7 @@ Also compatible and exported as a Ionic application.
 **Created at**
 2023-04
 
-### Coltivation App (Ionic 4)
+### Cultivation App (Ionic 4)
 
 <img src="/projects/angular/coltivation-app-ionic-4/coltivation-app-ionic-4-1.jpg" width="45%">
 <div style="display: flex; gap: 5px;">
@@ -278,12 +279,12 @@ For example you can choose how to re-render a list specifying:
 - How is going to be updated (by adding, changing, removing items or all at once)
 - When should be re-rendered and when it's not necessary
 
-Those specifics makes it 2 to 5 times faster then React (tested rendering the same 100 elements both in XPM and React).
+Those specifics makes it 2 to 3 times faster than React (tested rendering the same 100/1000/10000 elements both in XPM and React).
 
 **Current status**
 - In production since 2023
 - Runs packaging lines handling ~3 items/second
-- In production at mid-size manufacturing companies and/or their latency-critical softwares, including ENNEGI Srl
+- In production at mid-size manufacturing companies and/or their latency-critical software, including ENNEGI Srl
 
 **Created at**
 2022-04
@@ -352,7 +353,7 @@ Local version of the back-office project built in Electron.
 
 **Current status**
 - In production since 2025
-- In production at 2 mid-size manufacturing companies requiring to run softwares without internet connection, including ENNEGI Srl
+- In production at 2 mid-size manufacturing companies requiring to run software without internet connection, including ENNEGI Srl
 
 **Created at**
 2025-03
@@ -365,7 +366,7 @@ NPM module for Node.js, also compatible with Strapi as plugin, that allows to co
 
 **Current status**
 - In production since 2025
-- Used as part of back-office in 3 mid-size manufacturing companies
+- Used as part of back-office in 3 mid-size manufacturing companies, including ENNEGI Srl
 - Allowing the adoption of the `Industry 4.0` model
 
 **Created at**
@@ -409,7 +410,7 @@ Created to be super-light, it runs code only when needed without including it in
 
 Private module boosting Strapi capabilities without impacting performance.
 
-Part of a KLIK module created to specifically boot the accuracy of Strapi-based projects.
+Part of a KLIK module created to specifically boost the accuracy of Strapi-based projects.
 
 Feel free to [reach out](mailto:info@mattiamarchesini.com) for additional informations.
 
@@ -431,7 +432,7 @@ Feel free to [reach out](mailto:info@mattiamarchesini.com) for additional inform
   <img src="/projects/notion/vision-notion/vision-notion-3.jpg" width="22.5%">
 </div>
 
-Bridge module, built with Next.js, with internal modules that perfectly adapt to the Notion's page logics, allowing to easily connect any kind of Notion data to custom pages or custom softwares.
+Bridge module, built with Next.js, with internal modules that perfectly adapt to the Notion's page logics, allowing to easily connect any kind of Notion data to custom pages or custom software.
 
 Useful when Make, Zapier or other utilities can't be used or cannot handle Notion data deeply enough, triggering highly customized actions or showing custom interfaces.
 
@@ -476,11 +477,11 @@ Tools or plugins developed to work with complex WordPress websites, in productio
 
 Started as a code block for internal use that can be included in child themes, now it's a `MU-Plugin`.
 
-It anticipated the `MU-Plugins` logic, allowing to develop separated, optimized and easily maintainable modules that can be added to the WordPress website with low efforts.
+Works like an optimized version of `MU-Plugins`, allowing to develop separated, optimized and easily maintainable modules that can be added to the WordPress website with low efforts.
 
-Now, thanks to the `MU` logic, is even more powerful since it enables an internal marketplace where shared and tested modules can be downloaded and used with minimal configuration.
+More capable since it enables an internal marketplace where shared and tested modules can be downloaded and used with minimal configuration.
 
-It also introduces a new way to handle settings, way faster than the WordPress default, that works perfectly but also grants better performances and drastically reduces queries: a single query for all options used in all the modules, and no risk to load "too much" since the options retrieval system is optimized.
+It also introduces a new way to handle settings, way faster than the WordPress default, that works perfectly but also grants better performances and drastically reduces queries: a single query for all options needed, smart way to track when and which options should be loaded, and no risk to load "too much" since the options retrieval system is optimized.
 
 **Current status**
 - Working in 3 websites and 1 SaaS
@@ -500,10 +501,10 @@ It also introduces a new way to handle settings, way faster than the WordPress d
 </div>
 
 Plugin built for specific situations where:
-- An high number of request are mode on posts or custom types
+- An high number of request are made on posts or custom types
 - Requests need to filter or manipulate data using custom fields
 - Import and export needs to be simple and maintainable
-- Introucing plugins like `ACF` decrease performances since every filtered request takes to much to join tables and perform checks or updates on custom fields
+- Introducing plugins like `ACF` decrease performances since every filtered request takes to much to join tables and perform checks or updates on custom fields
 - Data should be visible and filtered by front-end users, in highly customizable tables with a tailor made UI
 
 In this case it's the perfect plugin, since:
@@ -524,7 +525,7 @@ In this case it's the perfect plugin, since:
 
 <img src="/projects/wordpress/wplog/wplog-1.jpg" width="45%">
 
-`MU-Plugin` creating a logging system that tracks and shows in a custom webpage PHP warnings, informations and errors, setting a custom log level to:
+`MU-Plugin` creating a logging system that tracks and shows in a custom webpage PHP warnings, info and errors, setting a custom log level to:
 - Debug while working
 - Detect strange behaviours or unnecessary operations
 - Run security checks
@@ -560,7 +561,7 @@ What if you could live an historical battle on your table, with your friends, wi
 
 Even in my childhood I loved strategy and wondered how history and nations were created, and I wanted to watch or play something real to really understand how things worked.
 
-So I decided to try and create it on my own, I did and many people asked me to buy the game or to play agian together.
+So I decided to try and create it on my own, I did and many people asked me to buy the game or to play again together.
 
 That's why I started:
 - The full game with rules, units, maps, cards all 100% playable and balanced
@@ -572,7 +573,7 @@ That's why I started:
 **Current status**
 - Completed and playable
 - Events where we play together
-- Registered look and feel, trademark, rules and concepts
+- Registered look and feel, trademark, format etc
 
 **Created at**
 2025-01
@@ -591,7 +592,7 @@ A deep narrative I kept in my mind for too long, I decided to start writing it y
 
 So I decided to create a presentation website, with the look and feel I have in mind and the possibility to ask for previews, drafts and chapters.
 
-I'ld love to receive any kind of feedback, I hope to complete the story soon sharing my thoughts, beliefs and imagination with everyone.
+I would love to receive any kind of feedback, I hope to complete the story soon sharing my thoughts, beliefs and imagination with everyone.
 
 **Current status**
 - Website: published and working, explaining the whole concept and setting behind the book
