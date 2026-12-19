@@ -34,7 +34,7 @@ Spoiler: created in less than 15 minutes with **KLIK**!
   - [Medical Front-end](#medical-front-end)
 - [Angular](#angular)
   - [Boat Management (Angular 2)](#boat-management-angular-2)
-  - [Cultivation App (Ionic 4)](#coltivation-app-ionic-4)
+  - [Cultivation App (Ionic 4)](#cultivation-app-ionic-4)
 - [Industry and Automations](#industry-and-automations)
   - [XPM Framework](#xpm-framework)
   - [Theme](#theme)
@@ -232,7 +232,7 @@ Also compatible and exported as a Ionic application.
   <img src="/projects/angular/coltivation-app-ionic-4/coltivation-app-ionic-4-5.jpg" width="22.5%">
 </div>
 
-Mobile app (Android/iOS) built with Ionic 4, designed to connect with coltivation panels and allowing the user to control:
+Mobile app (Android/iOS) built with Ionic 4, designed to connect with cultivation panels and allowing the user to control:
 - General status
 - Irrigation
 - Lights (adjusting colors and intensities)
