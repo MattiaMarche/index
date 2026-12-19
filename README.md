@@ -164,7 +164,7 @@ Built with Expo, also showing a complex UI where the user can both record and wa
 
 **Current status**
 - In production since 2020
-- Used by ~150 professionals, also italian universities
+- Used by ~150 professionals, including italian universities
 - Connected to a secure back-end with JWT auth and encrypted data
 
 **Created at**
@@ -213,7 +213,7 @@ Projects developed using Angular or Ionic in production environments, when Angul
 
 Restyling and rebuilding of an Angular 2+ management dashboard to control boat positions, users and operations from a central UI.
 
-Also compatible and exported as a Ionic application.
+Also compatible and exported as an Ionic application.
 
 **Current status**
 - In production from 2023
@@ -276,10 +276,10 @@ I created a basic framework that you could find similar to React, but way faster
 For example you can choose how to re-render a list specifying:
 
 - If it's expected to be ordered
-- How is going to be updated (by adding, changing, removing items or all at once)
+- How it is going to be updated (by adding, changing, removing items or all at once)
 - When should be re-rendered and when it's not necessary
 
-Those specifics makes it 2 to 3 times faster than React (tested rendering the same 100/1000/10000 elements both in XPM and React).
+These options make it 2 to 3 times faster than React (tested rendering the same 100/1000/10000 elements both in XPM and React).
 
 **Current status**
 - In production since 2023
@@ -412,7 +412,7 @@ Private module boosting Strapi capabilities without impacting performance.
 
 Part of a KLIK module created to specifically boost the accuracy of Strapi-based projects.
 
-Feel free to [reach out](mailto:info@mattiamarchesini.com) for additional informations.
+Feel free to [reach out](mailto:info@mattiamarchesini.com) for additional information.
 
 **Current status**
 - Private module that lets KLIK generate Strapi-based back-ends through declared tools
@@ -477,11 +477,11 @@ Tools or plugins developed to work with complex WordPress websites, in productio
 
 Started as a code block for internal use that can be included in child themes, now it's a `MU-Plugin`.
 
-Works like an optimized version of `MU-Plugins`, allowing to develop separated, optimized and easily maintainable modules that can be added to the WordPress website with low efforts.
+Works like an optimized version of `MU-Plugins`, allowing to develop separated, optimized and easily maintainable modules that can be added to the WordPress website with little effort.
 
 More capable since it enables an internal marketplace where shared and tested modules can be downloaded and used with minimal configuration.
 
-It also introduces a new way to handle settings, way faster than the WordPress default, that works perfectly but also grants better performances and drastically reduces queries: a single query for all options needed, smart way to track when and which options should be loaded, and no risk to load "too much" since the options retrieval system is optimized.
+It also introduces a new way to handle settings, faster than the WordPress default, that works perfectly but also grants better performances and drastically reduces queries: a single query for all options needed, smart way to track when and which options should be loaded, and no risk to load "too much" since the options retrieval system is optimized.
 
 **Current status**
 - Working in 3 websites and 1 SaaS
@@ -501,10 +501,10 @@ It also introduces a new way to handle settings, way faster than the WordPress d
 </div>
 
 Plugin built for specific situations where:
-- An high number of request are made on posts or custom types
+- A high number of request are made on posts or custom types
 - Requests need to filter or manipulate data using custom fields
 - Import and export needs to be simple and maintainable
-- Introducing plugins like `ACF` decrease performances since every filtered request takes to much to join tables and perform checks or updates on custom fields
+- Introducing plugins like `ACF` decrease performances since every filtered request takes too much to join tables and perform checks or updates on custom fields
 - Data should be visible and filtered by front-end users, in highly customizable tables with a tailor made UI
 
 In this case it's the perfect plugin, since:
@@ -542,7 +542,7 @@ In this case it's the perfect plugin, since:
 
 In this section you can find a tiny piece of my world, the one I build after work.
 
-In some of those website I also used public modules I published:
+In some of those websites I also used public modules I published:
 - [I18n TypeScript](https://github.com/MattiaMarche/i18n-lite-ts)
 - [I18n JavaScript](https://github.com/MattiaMarche/i18n-lite-js)
 - [Slideshow JavaScript](https://github.com/MattiaMarche/slideshow-js)
@@ -573,7 +573,7 @@ That's why I started:
 **Current status**
 - Completed and playable
 - Events where we play together
-- Registered look and feel, trademark, format etc
+- Registered look and feel, trademark, format
 
 **Created at**
 2025-01
