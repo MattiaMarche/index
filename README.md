@@ -6,20 +6,22 @@ Most of these were developed for clients, research, or experimental purposes and
 
 If you're interested in any of these projects, want to discuss similar ideas, or explore collaboration opportunities, feel free to get in touch.
 
-## Web version
-
-A web version is available on the link: [https://marchesini-portfolio.vercel.app/portfolio](https://marchesini-portfolio.vercel.app/portfolio)
-
-Spoiler: created in less than 15 minutes with **KLIK**!
-
 ## Contacts
 
 - Author: Mattia Marchesini
 - Email: [info@mattiamarchesini.com](mailto:info@mattiamarchesini.com)
+- Linkedin: [Mattia Marchesini](https://www.linkedin.com/in/mattia-marchesini-030044b1/)
 - Website (Personal): [https://mattiamarchesini.com](https://mattiamarchesini.com)
 - Services: [https://marches.dev](https://marches.dev)
-- Linkedin: [Mattia Marchesini](https://www.linkedin.com/in/mattia-marchesini-030044b1/)
-- Web Portfolio (DEMO for KLIK): [https://marchesini-portfolio.vercel.app/portfolio](https://marchesini-portfolio.vercel.app/portfolio)
+
+## Services
+
+- Custom Software: [https://marches.dev/en/custom-software](https://marches.dev/en/custom-software)
+- AI Integration: [https://marches.dev/en/ai-integration](https://marches.dev/en/ai-integration)
+- Software Audit: [https://marches.dev/en/software-audit](https://marches.dev/en/software-audit)
+- Second Opinion: [https://marches.dev/en/second-opinion](https://marches.dev/en/second-opinion)
+- AI Training: [https://marches.dev/en/ai-training](https://marches.dev/en/ai-training)
+- Technical SEO/GEO: [https://marches.dev/en/technical-seo](https://marches.dev/en/technical-seo)
 
 ## Table of Contents
 
@@ -74,6 +76,11 @@ developer and logged.
   working and evolving without KLIK.
 - Models are your choice: **local models** or **your own API keys**.
 - Custom code is still allowed, in separate folders under your control.
+
+**Demo**
+A web Demo of this page is available on the link: [https://marchesini-portfolio.vercel.app/portfolio](https://marchesini-portfolio.vercel.app/portfolio), build to show the capabilities of KLIK and its modules (first version built in 2023).
+
+Spoiler: created in less than 15 minutes with **KLIK**!
 
 **Current status**
 - Private, in active development
